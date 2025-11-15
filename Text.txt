@@ -1,0 +1,52 @@
+*** Important ***
+
+TanStack Query  --> This is one library in React.js
+
+1.Internally this one have Optimization technics Those are helping to quick access
+
+
+//Side Effects handle by useEffect
+*** useEffect (() => {
+//Like 
+   API's 
+   setInterval
+   setTimeOut
+   clearInterval
+   clearTimeOut
+
+//Clean up function
+    () => {
+        clean code
+    }
+},[dependency]);
+
+2.This useEffect Things all are handle by  "TanStack" also.
+
+3.TanStack will helps us catching [it will store the data internally , when we need data that catching the data];
+
+4. We can also access globally also 
+
+5.Comparatively TanStack is better than to useEffect
+
+//Installation of TanStack
+
+**TanStack Query
+1.npm TanStack --> for official website
+2.npm devtools --> same there
+
+After main.jsx page
+
+//This is flow in side main.jsx page
+
+
+//This is constructor function
+const queryClient = new QueryClient()
+
+createRoot(document.getElementById('root')).render(
+  <AppProvider>
+    <QueryClientProvider client={queryClient}>
+      <App/>
+      <ReactQueryDevtools initialIsOpen={true}/>
+    </QueryClientProvider>
+  </AppProvider>
+);

@@ -1,0 +1,26 @@
+import React from 'react'
+import { useGlobalContext } from '../Context/Context';
+
+export const SearchForm = () => {
+  const { setSearchTerm } = useGlobalContext()
+
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    const searchValue = event.target.elements.search.value;
+
+    if(!searchValue) return;
+    setSearchTerm(searchValue);
+  }
+
+
+  return (
+    <section>
+      <h1 className='title'>Images From UnSplash</h1>
+      <form className='search-form' onSubmit={handleSubmit}>
+        <input type="text" className='form-input search-input' name='search' placeholder='search of images'/>
+        <button type='submit' className='btn'>Search</button>
+      </form>
+      
+    </section>
+  )
+}
